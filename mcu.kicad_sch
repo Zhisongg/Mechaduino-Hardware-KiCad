@@ -7950,6 +7950,7 @@
 	(symbol
 		(lib_id "Device:C")
 		(at 166.37 130.81 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7959,7 +7960,7 @@
 		(dnp no)
 		(uuid "edeb0f9c-a955-47b8-bacc-f5c89d19c4b6")
 		(property "Reference" "C4"
-			(at 158.75 129.54 0)
+			(at 173.99 129.54 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7970,7 +7971,7 @@
 			)
 		)
 		(property "Value" "0.1u"
-			(at 158.75 132.08 0)
+			(at 173.99 132.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7981,7 +7982,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 167.3352 134.62 0)
+			(at 165.4048 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

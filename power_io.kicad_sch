@@ -5640,6 +5640,7 @@
 	(symbol
 		(lib_id "Device:R")
 		(at 250.19 66.04 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5649,7 +5650,7 @@
 		(dnp no)
 		(uuid "2f97ef2a-f51d-4f71-8586-c4d2c7b73d0b")
 		(property "Reference" "R9"
-			(at 252.73 64.7699 0)
+			(at 247.65 64.7699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5660,7 +5661,7 @@
 			)
 		)
 		(property "Value" "52.3k"
-			(at 251.968 67.31 0)
+			(at 248.412 67.31 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5671,7 +5672,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 248.412 66.04 90)
+			(at 251.968 66.04 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
